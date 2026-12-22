@@ -16,7 +16,7 @@
 [![Смотреть демо на YouTube](https://img.shields.io/badge/▶%20Смотреть%20демо-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/oAya3GIMeNA)
 
 </div>
-
+Чтобы не распространять файлы игры и модпака. Здесь только описание и видео работы.
 ---
 
 ## 📺 Видео работы
