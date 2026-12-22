@@ -12,7 +12,9 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@xwmedepp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xwmedepp)
 
 **В репозитории нет бинарников и файлов игры — только описание и видео работы.**
+
 **Чтобы не распространять файлы игры и модпака. Здесь только описание и видео работы.**
+
 [![Смотреть демо на YouTube](https://img.shields.io/badge/▶%20Смотреть%20демо-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/oAya3GIMeNA)
 
 </div>
