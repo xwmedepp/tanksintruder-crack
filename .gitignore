@@ -1,0 +1,25 @@
+# В репозитории только описание и видео — бинарники не публикуем
+*.exe
+*.dll
+*.rar
+*.zip
+*.7z
+*.pkg
+*.tim
+*.pyc
+*.pyo
+*.log
+*.bin
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.orig
+*.bak
+*_push.bin
+patch_*.py
+!docs/**/*.md
